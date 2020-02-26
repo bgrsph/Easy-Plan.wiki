@@ -1,0 +1,1 @@
+[Weekly Progress Achieved](https://github.com/bgrsph/Easy-Plan/wiki/Weekly-Progress-Achieved)
