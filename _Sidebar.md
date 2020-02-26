@@ -1,5 +1,1 @@
-### EasyPlan by
-* Sitare Arslantürk
-* Melike Kavcıoğlu
-* Kadri Mert Lüleci
-* Buğra Sipahioğlu
+[Weekly Progress Achieved](https://github.com/bgrsph/Easy-Plan/wiki/Weekly-Progress-Achieved)
