@@ -1,1 +1,7 @@
-[Weekly Progress Achieved](https://github.com/bgrsph/Easy-Plan/wiki/Weekly-Progress-Achieved)
+Contributers: 
+* Sitare Arslantürk
+* Melike Kavcıoğlu
+* Kadri Mert Lüleci
+* Buğra Sipahioğlu
+
+All students are the members of Koç University Computer Engineering Department. This project is for COMP - 491 Computer Engineering Design course.
