@@ -19,6 +19,7 @@
 * Signup design is ready and published on Github
 * Login page has a direction to sign up page.
 * Both pages check for the e-mail address constraint: @ku.edu.tr is mandatory.
+* Error messages are given.
 
 
 ***
