@@ -22,7 +22,7 @@
 * Error messages are given.
 
 
-![loginpage](https://user-images.githubusercontent.com/57153939/75436356-781da880-5965-11ea-97ce-538af07b86bf.png) ![signup page](https://user-images.githubusercontent.com/57153939/75436367-7c49c600-5965-11ea-84c0-6f4fb7d58fbd.png)
+![loginpage](https://user-images.githubusercontent.com/57153939/75436767-20cc0800-5966-11ea-83da-85d272a2f927.png)       ![signup page](https://user-images.githubusercontent.com/57153939/75436367-7c49c600-5965-11ea-84c0-6f4fb7d58fbd.png)
 
 
 
