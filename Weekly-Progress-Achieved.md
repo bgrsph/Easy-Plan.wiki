@@ -20,9 +20,9 @@
 * Login page has a direction to sign up page.
 * Both pages check for the e-mail address constraint: @ku.edu.tr is mandatory.
 * Error messages are given.
-
-
-![loginpage](https://user-images.githubusercontent.com/57153939/75436767-20cc0800-5966-11ea-83da-85d272a2f927.png)       ![signup page](https://user-images.githubusercontent.com/57153939/75436367-7c49c600-5965-11ea-84c0-6f4fb7d58fbd.png)
+* The sign up page is fully implemented.
+  * Firebase is used to store the accounts.
+  * E-mail, password, first name, last name constraints are implemented.
 
 
 **iOS Development:**
