@@ -1,17 +1,7 @@
-## Week #1 - #2 (Done)
-### BackGround Research
-* Getting familiar with iOS programming
-* Getting familiar with Android programming
-* Learning how to get data for the application
-* Establishing GitHub page
-
-
-***
 ## Week #3 - #5 (Current)
 ### Web Site
 * Website for introducing this project is now online at the Wiki tab of Github.
 * We are currently adding the processes which are done.
-
 
 ### Login and SignUp Pages
 **Android Development:**
@@ -23,7 +13,8 @@
 * The sign up page is fully implemented.
   * Firebase is used to store the accounts.
   * E-mail, password, first name, last name constraints are implemented.
-
+* Reset password is implemented.
+* Login is implemented according to Firebase Authentication.
 
 **iOS Development:**
 * Login design is ready and published on Github
@@ -37,5 +28,11 @@
 
 ![qemu-system-x86_64_0htobndoBf](https://user-images.githubusercontent.com/57153939/75546990-f13aff80-5a3a-11ea-8171-291f8351d6e9.png) ![qemu-system-x86_64_6CQDFqxAFh](https://user-images.githubusercontent.com/57153939/75546995-f39d5980-5a3a-11ea-8299-56548980ae5e.png)
 
-
 ***
+## Week #1 - #2 (Done)
+### BackGround Research
+* Getting familiar with iOS programming
+* Getting familiar with Android programming
+* Learning how to get data for the application
+* Establishing GitHub page
+
