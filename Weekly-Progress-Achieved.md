@@ -14,7 +14,8 @@
   * Firebase is used to store the accounts.
   * E-mail, password, first name, last name constraints are implemented.
 * Reset password is implemented.
-* Login is implemented according to Firebase Authentication.
+* Firestore Authentication is performed.
+* The users are created and stored inside Google's Firestore
 
 **iOS Development:**
 * Login design is ready and published on Github
