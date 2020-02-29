@@ -16,6 +16,7 @@
 * Reset password is implemented.
 * Firestore Authentication is performed.
 * The users are created and stored inside Google's Firestore
+* Application remembers the user if the checkbox is checked and opens the main page directly.
 
 **iOS Development:**
 * Login design is ready and published on Github
