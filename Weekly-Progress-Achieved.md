@@ -9,6 +9,8 @@
 * Help Center Page is fully implemented. There are 4 cards: FAQ, Contact Us, KUSIS Help, and Registration.
 * Each card do their work correctly.
 * [Click](https://drive.google.com/file/d/1KsitVCazvUgwFFv_F3fLr2PEkep-oEeg/view?usp=sharing) for Help Center demonstration.
+![qemu-system-x86_64_2rJQdugjX4](https://user-images.githubusercontent.com/57153939/76457254-7cc47100-63e9-11ea-8258-6e04613c24ca.png)
+
 
 **iOS Development:**
 * Bottom Navigator is created.
