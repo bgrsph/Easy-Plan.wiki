@@ -60,7 +60,6 @@
 * Firestore Authentication is performed.
 * The users are created and stored inside Google's Firestore. 
 
-![qemu-system-x86_64_0htobndoBf](https://user-images.githubusercontent.com/57153939/75546990-f13aff80-5a3a-11ea-8171-291f8351d6e9.png) ![qemu-system-x86_64_6CQDFqxAFh](https://user-images.githubusercontent.com/57153939/75546995-f39d5980-5a3a-11ea-8299-56548980ae5e.png)
 
 ***
 ## Week #1 - #2 (Done)
