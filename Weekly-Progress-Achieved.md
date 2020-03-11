@@ -1,4 +1,18 @@
-## Week #3 - #5 (Current)
+## Week #6 - #8 (Current)
+### Home Page Design
+**Android Development:**
+* Bottom Navigator is created.
+* Items are added on the menu: Class Search, Plans, Help Center, Profile
+* All tabs are fragments so that the app does not create a new bottom navigator bar, and maintains the state.
+* On Profile tab, there is a logout button. 
+* [Click](https://drive.google.com/open?id=1Iwdn21TUkkmqcREk3dmpYB-l-WohoXMb) for current demonstration.
+
+**iOS Development:**
+### Course Selection Page Design
+
+***
+
+## Week #3 - #5 (Done)
 ### Web Site
 * Website for introducing this project is now online at the Wiki tab of Github.
 * We are currently adding the processes which are done.
@@ -17,6 +31,9 @@
 * Firestore Authentication is performed.
 * The users are created and stored inside Google's Firestore
 * Application remembers the user if the checkbox is checked and opens the main page directly.
+* Video is added for the welcome page.
+* Remember me works.
+* Logout disables remember me
 
 **iOS Development:**
 * Login design is ready and published on Github
