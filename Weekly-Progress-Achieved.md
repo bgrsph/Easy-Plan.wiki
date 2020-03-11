@@ -6,6 +6,9 @@
 * All tabs are fragments so that the app does not create a new bottom navigator bar, and maintains the state.
 * On Profile tab, there is a logout button. 
 * [Click](https://drive.google.com/open?id=1Iwdn21TUkkmqcREk3dmpYB-l-WohoXMb) for current demonstration.
+* Help Center Page is fully implemented. There are 4 cards: FAQ, Contact Us, KUSIS Help, and Registration.
+* Each card do their work correctly.
+* [Click](https://drive.google.com/file/d/1KsitVCazvUgwFFv_F3fLr2PEkep-oEeg/view?usp=sharing) for Help Center demonstration.
 
 **iOS Development:**
 * Bottom Navigator is created.
