@@ -8,8 +8,14 @@
 * [Click](https://drive.google.com/open?id=1Iwdn21TUkkmqcREk3dmpYB-l-WohoXMb) for current demonstration.
 
 **iOS Development:**
-### Course Selection Page Design
-
+### Login/Sign Up Page Design
+* Video added to Entry Page
+* Google sign-up added
+* Remember me button added
+### Home Page Design
+* Bottom Navigator is created.
+* Items are added on the menu: Class Search, Plans, Help Center, Profile
+* All tabs are fragments so that the app does not create a new bottom navigator bar, and maintains the state.
 ***
 
 ## Week #3 - #5 (Done)
