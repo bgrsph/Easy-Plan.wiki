@@ -23,6 +23,7 @@
 * Video added to Entry Page
 * Google sign-up added
 * Remember me button added
+* [Click](https://drive.google.com/open?id=1oD1Wjm8jbP4JAPjQeYWo2WlO-9eMDsUs) for iOS demonstration.
 
 **Android Development:**
 * Video added to Entry Page
